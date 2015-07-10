@@ -32,3 +32,17 @@ Shown to each player one the picture has been guessed on and is just the Guessin
 View/View Controllers/ Classes
 Data Models 
 MVP Milestones
+- make program that randomly pulls choices from a bank of words and create google form asking for more!: 1
+- Think about classes needed on Parse and create them: 1
+- Make main pages and settings button, add friends button, and add games button, make buttons segue to the pages: 2
+- Make sectioned table view for the main screen: 1
+- fill table view with fake games and make them segue to a camera that displays a prompt above the camera screen, takes a picture, and asks to confirm it: 2
+- make the guessing screen where the prompt and three wrong answers will appear, the user will touch the one, their answer is recorded, and the correct answer is displayed: 3
+- create the receiving screen that the sender gets to see what the guesser guessed: 2
+- Find a way to connect users within games and send pictures that cause notifications: 3
+- make the new game screen and game requests section: 2
+- create the parse log in screen: 1
+- create the add friends section: 2
+- create the settings page: 1
+
+? - create the ended games section: 1

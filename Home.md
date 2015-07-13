@@ -1,5 +1,5 @@
 Objective:
-A one-shot charades game where players make faces to match prompts and send selfies, trying to get players to guess the prompt.
+A one-shot charades game where players make faces to match prompts and send selfies, trying to get other players to guess the prompt.
 
 Audience:
 Younger generation, teenagers , college students, fun-loving adults

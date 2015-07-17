@@ -46,3 +46,5 @@ MVP Milestones
 - create the settings page: 1
 
 ? - create the ended games section: 1
+? - implement "share with friends"
+? - use FB log in
